@@ -1,4 +1,4 @@
-Welcome to the DylanDrone wiki!
+Welcome to the DylanDrone V2 wiki!
 
 ## Overview
 
@@ -28,7 +28,12 @@ Here is what your drone will look like:
 
 ## Authors
 
-Laurence Lai, Lauren Rogers, Nikolai Nekrutenko
+Laurence Lai
+
+Lauren Rogers
+
+Nikolai Nekrutenko
+
 Advisor: Beatriz Asfora
 
 ## Misc Notes
