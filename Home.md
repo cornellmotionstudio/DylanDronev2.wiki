@@ -6,13 +6,14 @@ Here is the wiki for all things Dylan. You will be able to purchase the necessar
 
 Here is what your drone will look like:
 
-![PXL_20231105_181637551](https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/b4e9a8a2-1a06-4f0c-b6be-0667d468db96)
+![PXL_20231105_181637551](https://github.com/cornellmotionstudio/DylanDronev2/blob/master/assets/DylanV2.jpg)
 
 ## Contents
 
 ### Assembly
+* [Mechanical Hardware (DIYDrone Page)](https://github.com/cornellmotionstudio/DIYDrone/wiki): Description of how to build the drone frame and assembly
 
-* [Hardware](https://github.com/cornellmotionstudio/DIYDrone/wiki): Description of how to build the drone and a list of all parts
+* [Electrical Hardware](https://github.com/cornellmotionstudio/DIYDrone/wiki): Description of how to integrate the electrical components of Dylan
 
 * [Software](https://github.com/MotionStudioCornell/DylanDrone/wiki/Software): Description of needed software to allow the drone to fly and how to install it on a computer
 
