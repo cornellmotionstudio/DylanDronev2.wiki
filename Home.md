@@ -13,7 +13,7 @@ Here is what your drone will look like:
 ### Assembly
 * [Mechanical Hardware (DIYDrone Page)](https://github.com/cornellmotionstudio/DIYDrone/wiki): Description of how to build the drone frame and assembly
 
-* [Electrical Hardware](https://github.com/cornellmotionstudio/DIYDrone/wiki): Description of how to integrate the electrical components of Dylan
+* [Electrical Hardware](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Electrical-Hardware): Description of how to integrate the electrical components of Dylan
 
 * [Software](https://github.com/MotionStudioCornell/DylanDrone/wiki/Software): Description of needed software to allow the drone to fly and how to install it on a computer
 
