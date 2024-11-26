@@ -17,7 +17,7 @@ Here is what your drone will look like:
 
 * [Radio Control & Connections](https://github.com/cornellmotionstudio/DIYDrone/wiki/Radio-Control-&-Connections): Description of how to connect and set up radio control components 
 
-* [Flight Controller Software](https://github.com/MotionStudioCornell/DylanDronev2/wiki/Software): Description of needed software to allow the drone to fly and how to install it on a computer
+* [Flight Controller Software](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Software): Description of needed software to allow the drone to fly and how to install it on a computer
 
 ### Other
 
