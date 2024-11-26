@@ -29,15 +29,9 @@ Here is what your drone will look like:
 
 ## Authors
 
-Laurence Lai
-
-
-
-Lauren Rogers
-
-Nikolai Nekrutenko
-
 Advisor: Beatriz Asfora
+
+Lauren Rogers, Nikolai Nekrutenko, Lena Conde Araujo, Laurence Lai
 
 ## Misc Notes
 
