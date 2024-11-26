@@ -15,21 +15,23 @@ Here is what your drone will look like:
 
 * [Electrical Hardware](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Electrical-Hardware): Description of how to integrate the electrical components of Dylan
 
-* [Software](https://github.com/MotionStudioCornell/DylanDrone/wiki/Software): Description of needed software to allow the drone to fly and how to install it on a computer
+* [Software](https://github.com/MotionStudioCornell/DylanDronev2/wiki/Software): Description of needed software to allow the drone to fly and how to install it on a computer
 
 ### Other
 
-* [Dylan's BetaFlight Configuration](https://github.com/MotionStudioCornell/DylanDrone/wiki/BetaFlight%E2%80%90Config): text file directly pasted from entering `diff all` in BetaFlight CLI.
+* [Dylan's BetaFlight Configuration](https://github.com/MotionStudioCornell/DylanDronev2/wiki/BetaFlight%E2%80%90Config): text file directly pasted from entering `diff all` in BetaFlight CLI.
 
 ### Interfacing
 
-* [Flying Dylan](https://github.com/MotionStudioCornell/DylanDrone/wiki/Flying-Dylan)
+* [Flying Dylan](https://github.com/MotionStudioCornell/DylanDronev2/wiki/Flying-Dylan)
 
-* [Interpreting BetaFlight Logs](https://github.com/MotionStudioCornell/DylanDrone/wiki/BetaFlight-Black-Box-Log-Analysis)
+* [Interpreting BetaFlight Logs](https://github.com/MotionStudioCornell/DylanDronev2/wiki/BetaFlight-Black-Box-Log-Analysis)
 
 ## Authors
 
 Laurence Lai
+
+
 
 Lauren Rogers
 
