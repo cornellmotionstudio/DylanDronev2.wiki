@@ -107,7 +107,8 @@ save
 # CLI Dump
 If `diff all` doesn't work, try this:
 
-``` # 
+```yaml
+# 
 
 # cli dump
 ###ERROR IN input: UNKNOWN COMMAND, TRY 'HELP'###
@@ -1146,5 +1147,6 @@ set pitch_level_expo = 0
 # end the command batch
 batch end
 
-# ```
+# 
+```
 
