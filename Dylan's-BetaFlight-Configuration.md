@@ -1,8 +1,6 @@
 # Diff All
 
 ```yaml
-# Betaflight / STM32F405 (S405) 4.2.0 Jun 14 2020 / 03:04:43 (8f2d21460) MSP API: 1.43
-# 
 
 # diff all
 
