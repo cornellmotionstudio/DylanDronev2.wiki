@@ -21,7 +21,7 @@ Here is what your drone will look like:
 
 ### Other
 
-* [Dylan's BetaFlight Configuration](https://github.com/MotionStudioCornell/DylanDronev2/wiki/BetaFlight%E2%80%90Config): text file directly pasted from entering `diff all` in BetaFlight CLI.
+* [Dylan's BetaFlight Configuration](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Dylan's-BetaFlight-Configuratio): text file directly pasted from entering `diff all` in BetaFlight CLI.
 
 ### Interfacing
 
