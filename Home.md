@@ -27,7 +27,7 @@ Here is what your drone will look like:
 
 * [Flying Dylan](https://github.com/MotionStudioCornell/DylanDronev2/wiki/Flying-Dylan)
 
-* [Interpreting BetaFlight Logs](https://github.com/MotionStudioCornell/DylanDronev2/wiki/BetaFlight-Black-Box-Log-Analysis)
+* [Interpreting BetaFlight Logs](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Dylan's-BetaFlight-Configuration)
 
 ## Authors
 
