@@ -33,6 +33,7 @@ This is the schematic describing how different components will be wired together
 [PROVIDE NEW PICTURE]
 
 4. Attach ESC/FC stack.
+
 ![](https://m.media-amazon.com/images/I/71GGBs6sbVL.jpg)
 * Using the standoffs and screws provided in the kit, assembled the stack with the FC on top of the ESCs as pictured above
 
@@ -42,6 +43,7 @@ This is the schematic describing how different components will be wired together
 [ANNOTATED DIAGRAM]
 
 6. Attach the receiver.
+
 ![](https://m.media-amazon.com/images/I/51Oo1INl+JS.jpg)
 * Seal the receiver with heat shrink [RECOMMENDED HEAD]
 * Attach the receiver to the frame with a zip tie and remove the excess material using clippers
