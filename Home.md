@@ -11,11 +11,11 @@ Here is what your drone will look like:
 ## Contents
 
 ### Assembly
-* [Mechanical Hardware (This hyperlink will take you to a general page)](https://github.com/cornellmotionstudio/DIYDrone/wiki): Description of how to build the drone frame and assembly
+* [Mechanical Hardware (General Page)](https://github.com/cornellmotionstudio/DIYDrone/wiki): Description of how to build the drone frame and assembly
 
 * [Electrical Hardware](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Electrical-Hardware): Description of how to integrate the electrical components of Dylan
 
-* [Radio Control & Connections](https://github.com/cornellmotionstudio/DIYDrone/wiki/Radio-Control-&-Connections): Description of how to connect and set up radio control components 
+* [Radio Control & Connections (General Page)](https://github.com/cornellmotionstudio/DIYDrone/wiki/Radio-Control-&-Connections): Description of how to connect and set up radio control components 
 
 * [Flight Controller Software](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Software): Description of needed software to allow the drone to fly and how to install it on a computer
 
