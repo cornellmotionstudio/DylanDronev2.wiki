@@ -13,11 +13,63 @@ Please install the latest version of the following software:
     - To update the Flight Controller to the latest version of BetaFlight, the firmware running on the flight controller (FC)
 
 ## Updating & Configuration
-### Flight Controller Updating & Configuration
 
-I strongly recommend referencing this guide: https://oscarliang.com/flash-update-betaflight/
+### Part 1: Updating the Controller Software
 
-**Step 1:** Open [Betaflight Configurator](https://github.com/betaflight/betaflight-configurator/releases) and connect the drone's flight controller to your computer with a USB-C cable. The Betaflight Configurator software should automatically detect the connected flight controller.
+> When troubleshooting, I strongly recommend referencing this guide to find alternative steps: https://oscarliang.com/flash-edgetx/#How-to-Update-EdgeTX
+
+Step 1: Open [EdgeTX Buddy](https://buddy.edgetx.org/). Keeping the RadioMaster Boxer turned off, plug the USB-C cable into the top port.
+
+Step 2: Select the latest firmware version and then under the radio model, select RadioMaster Boxer. Press the Flash via USB button to start the updating process.
+
+Step 3: After the process is complete, unplug the radio from the computer.
+
+## Part 2: Updating the Drone Receiver ELRS
+> I strongly recommend referencing this guide when troubleshooting: https://www.expresslrs.org/software/updating/wifi-updating/
+
+Step 1: Open [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases). Select the latest firmware version under the `Releases` drop-down. Next, under the `Target` section, in the Device category drop-down select `Happymodel 2.4 GHz`, and in `Device`, select `HappyModel EP1/EP2 2.4GHz RX`. In `Flashing Method`, choose `WIFI`. Configure `Device options` as shown in the image below. Under `Flashing Options`, press the `BUILD` button and the building will commence.
+
+<img src ="https://github.com/cornellmotionstudio/DylanDrone/raw/master/assets/expresslrsdylan.png?raw=true">
+
+Step 2: After the build is complete, a finder or file explorer window will pop-up with the resulting firmware.bin file. Keep this tab open.
+
+<img src="https://private-user-images.githubusercontent.com/24818707/290592256-5c64923c-d7c9-4743-b77b-54492822775a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzM3OTY1ODQsIm5iZiI6MTczMzc5NjI4NCwicGF0aCI6Ii8yNDgxODcwNy8yOTA1OTIyNTYtNWM2NDkyM2MtZDdjOS00NzQzLWI3N2ItNTQ0OTI4MjI3NzVhLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDEyMTAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMjEwVDAyMDQ0NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTNiN2NjOGNmN2UxMjkyNTlhMmQ1OTdmNDBkNTY2ZDk4Zjc0ZGIzMGI3MDQ3NDM5YmRhZGExMmUyM2U3MGE1ODUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.GjHfAkcVowN0ZUnY79R2JEk_4iF8Gz2HFA18nf13ewA">
+
+Step 3: Plug in the battery to the drone, and wait for the lights on the receiver to start blinking rapidly. This should occur after approximately one minute, meaning the receiver is now in WiFi mode. With your computer, connect to the receiver's wifi network called `ExpressLRS` RX with network password `expresslrs`.
+
+Step 4: Once the connection is successful, a webpage will pop up. Select the update menu and drag the file into the firmware file attach box. Then, press the `Begin Flashing` button. The WiFi will disconnect before the update status reaches 100%, this is normal.
+
+Step 5: Unplug the battery and then plug it back in, waiting another minute to connect to the receiver once more. Once connected, verify that the firmware version matches the one that was just flashed on it by connecting to the website again and checking the 'Firmware Rev.' on the homepage. Its number should match the release you selected on ExpressLRS. If not, repeat Steps 1-4.
+
+Step 6: Under Binding Phrase, type in the binding phrase you would like to use. In our case, we used `Dylan1` for Dylan 1 and `Dylan2` for Dylan 2. Press the `Save Changes` button and the receiver will reboot. You can now disconnect power, and the receiver updating and configuration are now complete.
+
+### Part 3: Updating the Controller Transmitter ELRS
+> I strongly recommend referencing this guide when troubleshooting for alternative steps: https://www.expresslrs.org/quick-start/transmitters/rm-internal/
+
+**This is similar to the steps above for the ELRS receiver configuration.**
+
+Step 1: Open [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases). Select the latest firmware version under the `Releases` drop-down. Next, under the `Target` section, in the Device category drop-down select `RadioMaster 2.4 GHz`, and in `Device`, select `RadioMaster Pocket Internal 2.4Ghz TX`. In `Flashing Method`, choose `WIFI`. Under `Flashing Options`, press the `BUILD` button and the building will commence.
+
+<img src ="https://github.com/cornellmotionstudio/DylanDrone/raw/master/assets/pocket.png?raw=true">
+
+Step 2: After the build is complete, a finder or file explorer window will pop-up with the resulting firmware.bin file. Keep this tab open.
+
+Step 3: Turn on the controller by holding down the power button for a few seconds. Then, press the SYS button on the controller and select the first item in the menu by pressing on the scroll wheel. It should contain something along the lines of ExpressLRS Lua. Once in the menu, scroll down to the Enable WIFI option. With your computer, connect to the transmitters's wifi network called ExpressLRS TX using network password expresslrs.
+
+Step 4: Once the connection is successful, a webpage will popup. Select the update menu and drag the file into the firmware file attach box. Then, press the Begin Flashing button. The WiFi will disconnect before the update status reaches 100%, and this is absolutely normal.
+
+Step 5: Enter the ExpressLRS Lua menu again, and verify that the firmware version matches the one that you built. If not, repeat Steps 1-4.
+
+Step 6: Enable the WiFi once more with the `Enable WIFI option` and connect to it. Under `Binding Phrase` on the web page, type in the binding phrase you would like to use. In our case, we used `Dylan1` for Dylan 1 and `Dylan2` for Dylan 2. It is important that the transmitter and receiver's binding phrases match. Press the `Save Changes` button and the receiver will reboot. While still in the ExpressLRS Lua menu, toggle the `Model Match` option to `ON`.
+
+
+
+### Part 4: Flight Controller Updating & Configuration 
+
+> When troubleshooting, this guide can provide alternative ways for updating: https://oscarliang.com/flash-update-betaflight/
+
+**Step 1:** Open [Betaflight Configurator]
+(https://github.com/betaflight/betaflight-configurator/releases) and connect the drone's flight controller to your computer with a USB-C cable. The Betaflight Configurator software should automatically detect the connected flight controller.
 
 **Step 2:** In the Betaflight Configurator, navigate to the `Firmware Flasher` tab on the left. Press the `Auto-Detect` button and this should automatically select the correct board for your FC. 
 
