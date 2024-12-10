@@ -22,6 +22,9 @@ A continuity test is a method of checking whether an electrical circuit is compl
 
 3. Test the multimeter: Touch the probes together. If you hear a beep, you can move forward to the next step since you've confirmed continuity between the two probes.
 
+<img src="https://d36ndnmww3x0xq.cloudfront.net/trix-files/admin/pages/557/content_elements/new/1584445743275-multimeter-continuity.jfif">
+*In this image, continuity is alternatively tested through a wire. This procedure is OK as well.*
+
 4. Continue testing continuity in your drone. Place the black probe on one side and the red in the other. Generally, it doesn't matter where your black or red probes are placed unless you're testing the battery.
 
    a. If you're testing the battery, you test the negative and positive ends. You shouldn't hear a beep. **If you hear a beep this means your board would short circuit once powered. Re-solder your battery until you no longer hear a beep when testing its continuity.** Check every positive and negative terminal of the power distribution board
