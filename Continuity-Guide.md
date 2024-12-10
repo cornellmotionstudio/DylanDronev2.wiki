@@ -28,6 +28,8 @@ A continuity test is a method of checking whether an electrical circuit is compl
 
    b. Check connections on the flight controller, especially ground pads
 
+   c. Check the connection between your motor and the screws. If there is a beeping, it indicates continuity and you must loosen your screws to prevent the motor from overheating 
+
 ## Additional Notes:
 a. Always performing continuity tests before powering a newly built or **modified** drone
 
