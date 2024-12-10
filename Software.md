@@ -2,10 +2,13 @@
 
 - 1x Assembled Dylan - **remove the propellers for now** as they could cut your fingers off
 - 1x Charged 4S LiPo Battery (>= 16V)
+- 1x RadioMaster Pocket 
 - 1x USB-C to USB-A or USB-C to USB-C depending on the needs of your computer
 
 ### Software Required
-Please install the latest version of:
+Please install the latest version of the following software:
+- [EdgeTX Buddy](https://buddy.edgetx.org/)
+    - To update the radio to the latest version of EdgeTX, the operating system on our radios
 - [Betaflight Configurator](https://github.com/betaflight/betaflight-configurator/releases)
     - To update the Flight Controller to the latest version of BetaFlight, the firmware running on the flight controller (FC)
 
