@@ -66,8 +66,10 @@ This is the schematic describing how different components will be wired together
 10. Final steps
 * Attach the top plate to the frame with the screws provided in the kit
 * Place the battery on top of the frame and secure it with a battery strap
-* When first testing the drone, attach it to the gimbal for safety reasons and better observation of the drone's behavior when first testing!
 
+11. **Before Testing**
+* Performing [continuity testing](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Continuity-Guide). This must almost be done every time connections are re-soldered in the Drone.
+* During the first tests, attach the drone to the gimbal for safety reasons and better observation of the drone's behavior when first testing!
 
 ## Final Drone 
 ![](https://github.com/cornellmotionstudio/DylanDronev2/raw/master/assets/DylanV2.jpg)
