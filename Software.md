@@ -54,15 +54,15 @@ Step 1: Open [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-
 
 Step 2: After the build is complete, a finder or file explorer window will pop-up with the resulting firmware.bin file. Keep this tab open.
 
-Step 3: Turn on the controller by holding down the power button for a few seconds. Then, press the SYS button on the controller and select the first item in the menu by pressing on the scroll wheel. It should contain something along the lines of ExpressLRS Lua. Once in the menu, scroll down to the Enable WIFI option. With your computer, connect to the transmitters's wifi network called ExpressLRS TX using network password expresslrs.
+Step 3: Turn on the controller by holding down the power button for a few seconds. Then, press the `SYS` button on the controller and select the first item in the menu by pressing on the scroll wheel. It should contain something along the lines of `ExpressLRS Lua`. Once in the menu, scroll down to the `Enable WIFI option`. With your computer, connect to the transmitters's wifi network called `ExpressLRS TX` using network password `expresslrs`.
 
-Step 4: Once the connection is successful, a webpage will popup. Select the update menu and drag the file into the firmware file attach box. Then, press the Begin Flashing button. The WiFi will disconnect before the update status reaches 100%, and this is absolutely normal.
+[IMAGES OF THE REMOTE CONTROLLER DURING THIS PROCESS]
 
-Step 5: Enter the ExpressLRS Lua menu again, and verify that the firmware version matches the one that you built. If not, repeat Steps 1-4.
+Step 4: Once the connection is successful, a webpage will pop up. Select the update menu and drag the file into the firmware file attach box. Then, press the `Begin Flashing` button. The WiFi will disconnect before the update status reaches 100%, and this is absolutely normal.
 
-Step 6: Enable the WiFi once more with the `Enable WIFI option` and connect to it. Under `Binding Phrase` on the web page, type in the binding phrase you would like to use. In our case, we used `Dylan1` for Dylan 1 and `Dylan2` for Dylan 2. It is important that the transmitter and receiver's binding phrases match. Press the `Save Changes` button and the receiver will reboot. While still in the ExpressLRS Lua menu, toggle the `Model Match` option to `ON`.
+Step 5: Enter the `ExpressLRS Lua` menu again, and verify that the firmware version matches the one that you built. If not, repeat Steps 1-4.
 
-
+Step 6: Enable the WiFi once more with the `Enable WIFI option` and connect to it. Under `Binding Phrase` on the web page, type in the binding phrase you would like to use. In our case, we used `Dylan1` for Dylan 1 and `Dylan2` for Dylan 2. **It is important that the transmitter and receiver's binding phrases match.** Press the `Save Changes` button and the receiver will reboot. While still in the ExpressLRS Lua menu, toggle the `Model Match` option to `ON`.
 
 ### Part 4: Flight Controller Updating & Configuration 
 
