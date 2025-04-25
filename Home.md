@@ -31,9 +31,9 @@ Here is what your drone will look like:
 
 ## Authors
 
-Advisor: Beatriz Asfora
-
 Lauren Rogers, Nikolai Nekrutenko, Lena Conde Araujo, Laurence Lai
+
+Advisor: [Beatriz Asfora](https://github.com/basfora)
 
 ## Misc Notes
 
